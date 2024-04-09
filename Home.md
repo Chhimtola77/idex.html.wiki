@@ -25,4 +25,8 @@ Dean's Message Information On behalf of faculty members and staff of the College
 <img src="4lab"><br>
 
 </body>
-</html>[index.html](tola)
+</html>
+![1lab](https://github.com/Chhimtola77/idex.html/assets/165935593/c704526c-a02e-4807-b7a0-a59e767acc35)
+![2lab](https://github.com/Chhimtola77/idex.html/assets/165935593/872fd840-b6ca-4b10-82d1-f59ba2b9f090)
+![3lab](https://github.com/Chhimtola77/idex.html/assets/165935593/54e95d42-9f9b-4aaa-850a-bc352030bc58)
+![4lab](https://github.com/Chhimtola77/idex.html/assets/165935593/3470c605-1f9f-4a0c-aaa7-3d260c2a024a)
